@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Ultra Light Theme - Pure White Base */
+    --background: 0 0% 100%;
+    --foreground: 240 10% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 10%;
+
+    /* MixyGo Brand Colors - Purple Gradient */
+    --primary: 270 91% 65%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 285 85% 60%;
+    
+    /* Secondary Pink Accent */
+    --secondary: 330 81% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 240 4% 98%;
+    --muted-foreground: 240 5% 50%;
+
+    --accent: 240 4% 98%;
+    --accent-foreground: 240 10% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 6% 94%;
+    --input: 240 6% 96%;
+    --ring: 270 91% 50%;
+
+    --radius: 0.75rem;
+
+    /* Ultra Light theme gradients and shadows */
+    --gradient-primary: linear-gradient(135deg, hsl(270, 91%, 65%), hsl(330, 81%, 60%));
+    --shadow-glow: 0 4px 20px -4px hsl(270, 91%, 65%, 0.15);
+    --shadow-card: 0 1px 3px 0 hsl(240, 6%, 90%, 0.1), 0 1px 2px 0 hsl(240, 6%, 90%, 0.06);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Sidebar ultra light theme */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 240 10% 10%;
+    --sidebar-primary: 270 91% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 4% 98%;
+    --sidebar-accent-foreground: 240 10% 10%;
+    --sidebar-border: 240 6% 94%;
+    --sidebar-ring: 270 91% 50%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+}
+
+@layer utilities {
+  /* Gradient backgrounds */
+  .bg-gradient-primary {
+    background: linear-gradient(135deg, hsl(270, 91%, 65%), hsl(330, 81%, 60%));
+  }
+  
+  /* Glow effects */
+  .bg-primary-glow {
+    background-color: hsl(285, 85%, 60%);
+  }
+  
+  /* Shadow effects */
+  .shadow-glow {
+    box-shadow: 0 4px 20px -4px hsl(270, 91%, 65%, 0.15);
+  }
+  
+  /* Smooth transitions */
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+::-webkit-scrollbar {
+  display: none !important;
+}
